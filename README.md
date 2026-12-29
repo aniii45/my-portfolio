@@ -28,3 +28,8 @@ A responsive portfolio landing page that introduces me and my skills.
 
 ## AI Assistance
 I used Claude (an AI assistant) for code suggestions, documentation and fixing Git problems.
+
+## Reflection
+**Accepted:** I used the AI suggestion for a JavaScript mobile menu, because the links can be opened and closed on small screens.
+
+**Changed:** AI suggested a new sentence for the About section. I kept my original sentence and only removed the brackets, because it was simple and clear to me.
